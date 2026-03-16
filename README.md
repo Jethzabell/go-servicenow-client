@@ -1,6 +1,6 @@
 # go-servicenow-client
 
-A reusable Go client library for the ServiceNow Table API. Extracted from [go-capex-asset-manager](https://gitlab.cee.redhat.com/pwo/go-capex-asset-manager) to be used as a standalone dependency.
+A reusable Go client library for the ServiceNow Table API.
 
 ## Features
 
@@ -125,15 +125,15 @@ fmt.Println(record.AssignedTo.String()) // "John Doe"
 | `RetryDelay`| Base delay between retries          | 1s      |
 | `Timeout`   | HTTP client timeout per request     | 60s     |
 
-## Migrating from go-capex-asset-manager
+## Migrating from an internal package
 
-If you were importing the ServiceNow client from `go-capex-asset-manager/internal/servicenow`, update your imports:
+If you were using a ServiceNow client from an internal package, update your imports:
 
 ```go
-// Before
-import "gitlab.cee.redhat.com/pwo/go-capex-asset-manager/internal/servicenow"
+// Before (internal package)
+import "your-project/internal/servicenow"
 
-// After
+// After (standalone library)
 import servicenow "github.com/Jethzabell/go-servicenow-client"
 ```
 

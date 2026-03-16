@@ -13,7 +13,7 @@ import (
 
 // Config holds ServiceNow connection parameters.
 type Config struct {
-	// BaseURL is the ServiceNow instance URL (e.g. "https://redhat.service-now.com").
+	// BaseURL is the ServiceNow instance URL (e.g. "https://your-instance.service-now.com").
 	BaseURL string
 
 	// Username for basic authentication.
