@@ -1,0 +1,34 @@
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Build artifacts
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+
+# Test coverage
+coverage.out
+coverage.html
+*.out
+
+# Go vendor (use go modules)
+vendor/
+
+# Environment files
+.env
+.env.*
